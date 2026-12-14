@@ -1,22 +1,22 @@
-# G-Caisse – API
+# G-Caisse - API
 
-API REST de l'application mobile de tontines [G-Caisse](https://github.com/Reine-chimene/g-caisse-mobile).
+REST API for the [G-Caisse](https://github.com/Reine-chimene/g-caisse-mobile) savings group (tontine) mobile app.
 
-## Fonctionnalités
+## Features
 
-- Inscription et connexion des utilisateurs
-- Solde, historique des transactions et score de confiance (valeur de base pour l'instant)
-- Paiement en ligne via NotchPay, avec webhook de confirmation
-- Liste des tontines
+- User sign-up and login
+- Balance, transaction history and trust score (a default value for now)
+- Online payment through NotchPay, with a confirmation webhook
+- List of tontines
 
 ## Stack
 
 Node.js, Express 5, PostgreSQL (`pg`), dotenv.
 
-## Lancer en local
+## Run locally
 
 ```bash
 npm install
-# créer un fichier .env : DB_USER, DB_PASSWORD, DB_HOST, DB_PORT, DB_NAME, NOTCHPAY_KEY
-node server.js   # port 3000 par défaut
+# create a .env file: DB_USER, DB_PASSWORD, DB_HOST, DB_PORT, DB_NAME, NOTCHPAY_KEY
+node server.js   # port 3000 by default
 ```
